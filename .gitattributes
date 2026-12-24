@@ -1,0 +1,2 @@
+# Exclude HTML from GitHub language statistics to highlight the Python backend.
+*.html -linguist-detectable
