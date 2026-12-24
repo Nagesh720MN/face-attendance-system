@@ -250,10 +250,3 @@ feature work → commit to dev → test → Pull Request dev → main → merge
 
 ---
 
-## Team
-
-| Member | GitHub | Contribution |
-|---|---|---|
-| Member 1 | [@thakkarChintesh](https://github.com/thakkarChintesh) | Flask backend, database design, authentication, reports and export |
-| Member 2 | [@kevin9826jav](https://github.com/kevin9826jav) | Face recognition engine, enrollment and live attendance pages |
-| Member 3 | [@darkdevilkingofthehell](https://github.com/darkdevilkingofthehell) | Frontend UI: theme, layout, admin, teacher and student dashboards |
